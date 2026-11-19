@@ -13,6 +13,9 @@ I build practical projects around **AI Automation, AI Agents, n8n workflows, Pyt
 * 🧠 **Leave Policy RAG Assistant** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/1#issue-5688007901)
 * 🧠 **Nifty Trade Setup** — [Workflow ZIP](https://github.com/user-attachments/files/31909390/ankittradewithlogic-workflows.1.zip)
 * 🔌 **API Integration Projects** — [View Projects](#)
+## 🌐 Full-Stack Projects
+
+- 🏫 **NextSchool – School Communication Management Platform** – [GitHub Repository](https://github.com/AnkitBhavarkar/nextschool)
 
 ---
 

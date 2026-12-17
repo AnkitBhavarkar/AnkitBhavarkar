@@ -25,7 +25,7 @@ I build practical projects around **AI Automation, AI Agents, n8n workflows, Pyt
 ## 📊 Trade With Logic — NIFTY Market Research
 📊 Trade With Logic — NIFTY Research
 
-“Don’t use your brain, just follow the rules.” 🧠📏
+Don’t use your brain, just follow the rules. 🧠📏
 
 80+ market observations covering:
 • 15M & 1H price action

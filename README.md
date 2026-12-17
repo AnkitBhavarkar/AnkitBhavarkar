@@ -18,6 +18,7 @@ I build practical projects around **AI Automation, AI Agents, n8n workflows, Pyt
 - 🏫 **NextSchool – School Communication Management Platform** – [GitHub Repository](https://github.com/AnkitBhavarkar/nextschool)
 - **AI Customer Support Agent – Full-Stack AI Backend Application** – [GitHub Repository](https://github.com/AnkitBhavarkar/ai-customer-support-agent)
 - 📄 **RAG PDF Chatbot – Document-Based AI Assistant** — [GitHub Repository](https://github.com/AnkitBhavarkar/rag-pdf-chatbot)
+- 🔍 **AI Website Intelligence Agent – AI-Powered Company Research & Lead Enrichment** — [GitHub Repository](https://github.com/AnkitBhavarkar/ai-website-intelligence-agent)
 
 ---
 

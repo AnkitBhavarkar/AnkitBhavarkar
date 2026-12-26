@@ -5,14 +5,6 @@
 I build practical projects around **AI Automation, AI Agents, n8n workflows, Python, APIs, Product Management, Business Strategy, and financial-market research.**
 
 ---
-
-## 🤖 AI & Automation Projects (Built with n8n)
-
-* 🤖 **WhatsApp AI Receptionist** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/2#issue-5688036049)
-* ⚙️ **AI-Powered Lead Email Personalize** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/3#issue-5688078765)
-* 🧠 **Leave Policy RAG Assistanr** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/1#issue-5688007901)
-* 🧠 **Nifty Trade Setup** — [Workflow ZIP](https://github.com/user-attachments/files/31909390/ankittradewithlogic-workflows.1.zip)
-* 🔌 **API Integration Projects** — [View Projects](#)
 ## 🌐 Software & AI Application Projects
 
 - 🚁 **FlytGuard AI – Drone Security Analyst Cockpit** — [GitHub Repository](https://github.com/AnkitBhavarkar/flytguard-agent) | [Live Demo](https://flytguard-ai.wittybay-710ddffc.eastus.azurecontainerapps.io/)
@@ -20,6 +12,15 @@ I build practical projects around **AI Automation, AI Agents, n8n workflows, Pyt
 - **AI Customer Support Agent – Full-Stack AI Backend Application** – [GitHub Repository](https://github.com/AnkitBhavarkar/ai-customer-support-agent)
 - 📄 **RAG PDF Chatbot – Document-Based AI Assistant** — [GitHub Repository](https://github.com/AnkitBhavarkar/rag-pdf-chatbot)
 - 🔍 **AI Website Intelligence Agent – AI-Powered Company Research & Lead Enrichment** — [GitHub Repository](https://github.com/AnkitBhavarkar/ai-website-intelligence-agent)
+
+---
+## 🤖 AI & Automation Projects (Built with n8n)
+
+* 🤖 **WhatsApp AI Receptionist** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/2#issue-5688036049)
+* ⚙️ **AI-Powered Lead Email Personalize** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/3#issue-5688078765)
+* 🧠 **Leave Policy RAG Assistanr** — [View Project](https://github.com/AnkitBhavarkar/AnkitBhavarkar/issues/1#issue-5688007901)
+* 🧠 **Nifty Trade Setup** — [Workflow ZIP](https://github.com/user-attachments/files/31909390/ankittradewithlogic-workflows.1.zip)
+* 🔌 **API Integration Projects** — [View Projects](#)
 
 ---
 
